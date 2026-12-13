@@ -1,0 +1,18 @@
+[project]
+name = "ai-research-agent"
+version = "1.0.0"
+description = "Multi-agent research assistant: planner, parallel sub-agents with tools, and a synthesizer. Runs free (mock/Ollama) or with Claude."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = []
+
+[project.optional-dependencies]
+claude = ["anthropic"]
+dev = ["pytest>=8"]
+
+[project.scripts]
+research-agent = "research_agent.cli:main"
+
+[tool.setuptools]
+packages = ["research_agent"]
